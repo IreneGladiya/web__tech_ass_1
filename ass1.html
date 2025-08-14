@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>Travel Bucket List</title>
+
+    <style>
+        header {
+            background-color: black;
+            
+            color: white;
+           
+            text-align: center;
+           
+            padding: 5px;
+        }
+
+        body {
+
+            background-color: white;
+         
+            color: white;
+           
+            font-family: Arial, sans-serif;
+            
+            margin: 5px;
+            padding: 5px;
+            line-height: 1.6;
+        }
+
+        section {
+            background-color: grey;
+            
+            border: 5px solid white;
+           
+            padding: 20px;
+           
+            margin: 5px;
+         
+            border-radius: 5px;
+           
+        }
+
+        .image-row {
+            display: flex;
+            gap: 20px;
+          
+            text-align: center;
+            justify-content: center;
+          
+        }
+
+        .image-row img,
+        .images img {
+            width: 220px;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 2px solid #ccc;
+        }
+
+        .image-row div {
+            display: flex;
+            flex-direction: column;
+           
+            align-items: center;
+        }
+
+        .image-row h3 {
+            color: black;
+        }
+
+        form {
+            background: #ffffff;
+            padding: 20px;
+            max-width: 350px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        label {
+            display: block;
+            margin: 10px 0 5px;
+            font-weight: bold;
+        }
+
+        select,
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        input[type="submit"] {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background: grey;
+        }
+
+        .images {
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: center;
+           
+            gap: 20px;
+           
+        }
+
+        .images img {
+            width: 150px;
+            margin: 10px;
+            border-radius: 8px;
+            border: 2px solid #ccc;
+            cursor: grab;
+        }
+
+        .drop-zone {
+            border: 3px dashed white;
+            padding: 40px;
+            width: 300px;
+            margin: 20px auto;
+         
+            background-color: black;
+            border-radius: 10px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        video,
+        iframe {
+            border-radius: 10px;
+            border: 2px solid #ccc;
+            margin-top: 20px;
+        }
+
+        ul {
+            color: black;
+
+        }
+
+        th {
+
+            color: black;
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <section>
+
+        <header>
+
+            <h1>My Dream travel destinations💓</h1>
+            <h3>Join me on a virtual journey to my dream destinations....🥳</h3>
+
+        </header>
+
+    </section>
+
+    <section>
+        <center>
+            <h1>My top 5 travel destinations 🤌</h1>
+        </center>
+        <ol>
+
+            <li>Greece</li>
+            <ul>
+                <li>Chill on Santorini's beaches</li>
+                <li>Visit Delphi</li>
+            </ul>
+
+            <li>Paris</li>
+            <ul>
+                <li>Visit Eiffel Tower</li>
+                <li>Take a Seine River cruise</li>
+            </ul>
+
+            <li>Germany</li>
+            <ul>
+                <li>Explore the Christmas markets</li>
+                <li>Cycle along the Romantic Road</li>
+            </ul>
+
+            <li>Goa</li>
+            <ul>
+                <li>Dance at a beach party</li>
+                <li>Try different Mocktiles</li>
+            </ul>
+
+            <li>Kerala</li>
+            <ul>
+                <li>Cruise the backwaters in Alleppey</li>
+                <li>Visit temple by wearing their traditional saree</li>
+            </ul>
+        </ol>
+    </section>
+
+    <section>
+        <center>
+
+            <h1>Comparing my travel destinations with columns 🤫</h1>
+            <table border="5" cellpadding="20" width="80%">
+
+                <tr>
+                    <th>Place</th>
+                    <th>Greece</th>
+                    <th>Paris</th>
+                    <th>Germany</th>
+                    <th>Goa</th>
+                    <th>Kerala</th>
+                </tr>
+
+                <tr>
+                    <th>Best time to visit</th>
+                    <td>Summer</td>
+                    <td>Winter</td>
+                    <td>Summer</td>
+                    <td>Summer</td>
+                    <td>Rainy</td>
+                </tr>
+
+                <tr>
+                    <th>Budget</th>
+                    <td>20000</td>
+                    <td>10000</td>
+                    <td>100000</td>
+                    <td>50000</td>
+                    <td>30000</td>
+                </tr>
+
+                <tr>
+                    <th>Rating</th>
+                    <td>4.5/5</td>
+                    <td>4.9/5</td>
+                    <td>4.8/5</td>
+                    <td>4.4/5</td>
+                    <td>4.7/5</td>
+                </tr>
+
+            </table>
+        </center>
+    </section>
+
+    <section>
+        <center>
+            <h1>Images of my travel destinations ❣</h1>
+        </center>
+
+        <div class="image-row">
+            
+            <div>
+                <img src="greece.jpg" alt="Greece">
+                <h3>Greece</h3>
+            </div>
+            
+            <div>
+                <img src="paris.jpg" alt="Paris">
+                <h3>Paris</h3>
+            </div>
+            
+            <div>
+                <img src="germany.jpg" alt="Germany">
+                <h3>Germany</h3>
+            </div>
+            
+            <div>
+                <img src="goa.jpg" alt="Goa">
+                <h3>Goa</h3>
+            </div>
+            
+            <div>
+                <img src="kerala.jpg" alt="Kerala">
+                <h3>Kerala</h3>
+            </div>
+        </div>
+        </center>
+    </section>
+
+    <section>
+        <h2>
+            <center>
+                Plan Your Dream Trip 🔥</center>
+        </h2>
+        
+        <form style="background: black; color: white; border:none;">
+            <label for="season">Preferred Travel Season:</label>
+            <select id="season" name="season">
+                <option value="spring">Spring</option>
+                <option value="summer">Summer</option>
+                <option value="autumn">Autumn</option>
+                <option value="winter">Winter</option>
+            </select>
+
+            <label for="trip-date">Planned Trip Date:</label>
+            <input type="date" id="trip-date" name="trip-date">
+
+            <label for="budget">Budget Preference:</label>
+    <output id="budgetAmount">₹1000</output>
+    <input type="range" id="budget" name="budget" min="1000" max="10000" step="500" value="1000"
+           oninput="budgetAmount.value = '₹' + this.value">
+
+    <input type="submit" value="Submit">
+        </form>
+    </section>
+    
+    <section>
+        <center>
+            <h2>Drag and Drop Your Favorite Destination 🫶</h2>
+
+            <div class="images">
+                <img src="greece.jpg" draggable="true" alt="Greece">
+                <img src="paris.jpg" draggable="true" alt="Paris">
+                <img src="germany.jpg" draggable="true" alt="Germany">
+                <img src="goa.jpg" draggable="true" alt="Goa">
+                <img src="kerala.jpg" draggable="true" alt="Kerala">
+            </div>
+
+            <div class="drop-zone">
+                Drop your favorite destination image here!
+
+            </div>
+        </center>
+    </section>
+    
+    <section>
+        <center>
+            <h2>Travel Audio 🎵🎶</h2>
+            <audio controls autoplay loop>
+                <source src="C:\Users\Irene Gladiya\Music\Mouna Ragam Bgm-Downringtone.com.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </center>
+    </section>
+
+    <section>
+        <center>
+            <h2>Travel video 📷</h2>
+            <iframe width="400" height="225" src="https://www.youtube.com/embed/yONFghDe__w?si=y_ncZTPE3f6H1xiY"
+                title="YouTube travel video" frameborder="0" allowfullscreen>
+            </iframe>
+        </center>
+
+    </section>
+</body>
+
+</html>
